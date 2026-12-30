@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.png binary
+*.xlsx binary
+# Saved as Shift_JIS on purpose. Git must not change its bytes.
+examples/legacyshop/batch/customer_code.py -text
+apps/web/src/api/schema.d.ts linguist-generated
