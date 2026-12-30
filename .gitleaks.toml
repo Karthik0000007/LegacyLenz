@@ -1,0 +1,17 @@
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Synthetic credentials used to test secret redaction"
+paths = [
+  '''^(/repo/)?examples/legacyshop/api/db\.py$''',
+  '''^(/repo/)?backend/tests/''',
+]
+
+[[allowlists]]
+description = "Local files that are never committed"
+paths = ['''(^|/)\.env$''', '''(^|/)\.pytest_cache/''', '''(^|/)node_modules/''', '''(^|/)\.venv/''']
+
+[[allowlists]]
+description = "Issue ids in a SonarQube report look like API keys"
+paths = ['''^(/repo/)?examples/reports/legacyshop-sonarqube\.json$''']
